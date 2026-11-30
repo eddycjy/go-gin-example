@@ -3,7 +3,7 @@
 all: build
 
 build:
-	@go build -v .
+	@go build -v ./cmd/server
 
 tool:
 	go vet ./...; true
